@@ -1,11 +1,38 @@
 # Secrets and Credentials
 .env
+.env.*
+!.env.example
+!.env.sample
 *.env
 .env.local
-*.ipynb
-*.csv
-*.png
+*.local
 
+# Local app/runtime data
+settings.json
+.streamlit/
+*.log
+*.sqlite
+*.db
+
+# Data and notebook artifacts
+*.csv
+*.parquet
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+*.ipynb
+*.ipynb_checkpoints/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.python-version
 
 # Operating System Files
 .DS_Store
@@ -13,14 +40,9 @@ Thumbs.db
 
 # Dependencies (Don't push these, they are huge!)
 node_modules/
-__pycache__/
-venv/
-.venv/
-.vscode
 .vscode/
-
-
 
 # Build folders
 dist/
 build/
+site/
